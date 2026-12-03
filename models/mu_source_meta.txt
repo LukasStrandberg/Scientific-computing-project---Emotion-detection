@@ -1,0 +1,6 @@
+ckpt=models/MAE_DFER-ElderReact.pth
+clips=1323
+label_file=None
+dim=512
+norm=9.7143
+mean_per_dim_std=0.7129
