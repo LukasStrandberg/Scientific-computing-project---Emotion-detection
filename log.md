@@ -43,3 +43,6 @@ Hade möte med Anders angående anpassad data, han försöker få tillgång via 
 
 ## 2026/11/25
 Jobbar vidare på att clustra MECO datan och jämföra med vår patient.
+
+## 2026/12/01
+Arbetar med rapporten och feedback från postern. 
