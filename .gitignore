@@ -225,8 +225,8 @@ __marimo__/
 .streamlit/secrets.toml
 
 models/checkpoint-99.pth
-models/MAE-DFER-ElderReact-yolo.pth
 models/MAE_DFER-ElderReact.pth
+models/MAE-DFER-ElderReact-yolo.pth
 models/MAE-ElderReact.pth
 models/yolov8n-face.pt
 models/yolov8n.pt
@@ -237,3 +237,4 @@ cache/
 extras/
 results/review/
 results/normalize
+results/videos
