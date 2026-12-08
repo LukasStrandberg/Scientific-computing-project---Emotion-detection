@@ -46,3 +46,12 @@ Jobbar vidare på att clustra MECO datan och jämföra med vår patient.
 
 ## 2026/12/01
 Arbetar med rapporten och feedback från postern. 
+
+## 2026/12/02
+Justerat resultat plottar.
+
+## 2026/12/03
+Fortsatt arbete med färdigställa resultat
+
+## 2026/12/08
+Arbetat med postern.
