@@ -55,3 +55,8 @@ Fortsatt arbete med färdigställa resultat
 
 ## 2026/12/08
 Arbetat med postern.
+
+## 2026/12/09
+Poster och resultat
+
+
